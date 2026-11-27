@@ -15,7 +15,6 @@ export default function Footer() {
         <div>
           <strong>Navegación</strong>
           <ul>
-            <li><a href="#home">Inicio</a></li>
             {DATA.menu.filter((m) => !m.destacado).map((m) => <li key={m.id}><a href={"#" + m.id}>{m.label}</a></li>)}
             <li><a href="#novedades">Novedades</a></li>
             <li><a href="#trabaja-con-nosotros">Trabajá con nosotros</a></li>

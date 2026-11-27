@@ -22,7 +22,7 @@ export default function Header({ pagina }) {
                   <a href={"#" + item.id} className="btn btn-destacado" onClick={cerrar}>{item.label}</a>
                 </li>
               ) : (
-                <li key={item.id}>
+                <li key={item.id} className={item.soloMovil ? "solo-movil" : undefined}>
                   <a
                     href={"#" + item.id}
                     className={(pagina === item.id ? "activo" : "") + (item.urgente ? " nav-urgente" : "")}

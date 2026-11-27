@@ -123,6 +123,8 @@ export const DATA = {
   },
 
   menu: [
+    // "soloMovil": se muestra solo en el menú desplegable (☰); en pantallas anchas se vuelve al inicio con el logo.
+    { id: "home", label: "Inicio", soloMovil: true },
     { id: "institucional", label: "Institucional" },
     { id: "planes", label: "Planes" },
     { id: "cartilla", label: "Cartilla" },
