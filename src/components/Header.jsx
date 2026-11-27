@@ -10,7 +10,9 @@ export default function Header({ pagina }) {
     <header className="header">
       <BarraUrgencias />
       <div className="contenedor header-principal">
-        <a href="#home" className="logo">OSMISS<span>.</span></a>
+        <a href="#home" className="logo" aria-label="OSMISS - Inicio">
+          <img src="logos/osmiss-logo.png" alt="OSMISS" />
+        </a>
         <button className="btn-menu" aria-label="Abrir menú" onClick={() => setAbierto(!abierto)}>☰</button>
         <nav className={"nav" + (abierto ? " abierto" : "")}>
           <ul>
