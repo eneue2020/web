@@ -16,20 +16,23 @@ export default function Header({ pagina }) {
         <button className="btn-menu" aria-label="Abrir menú" onClick={() => setAbierto(!abierto)}>☰</button>
         <nav className={"nav" + (abierto ? " abierto" : "")}>
           <ul>
-            {DATA.menu.map((item) => (
-              <li key={item.id}>
-                <a
-                  href={"#" + item.id}
-                  className={(pagina === item.id ? "activo" : "") + (item.urgente ? " nav-urgente" : "")}
-                  onClick={cerrar}
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))}
-            <li className="nav-cta">
-              <a href="#afiliarme" className="btn btn-destacado" onClick={cerrar}>Quiero afiliarme</a>
-            </li>
+            {DATA.menu.map((item) =>
+              item.destacado ? (
+                <li key={item.id} className="nav-cta">
+                  <a href={"#" + item.id} className="btn btn-destacado" onClick={cerrar}>{item.label}</a>
+                </li>
+              ) : (
+                <li key={item.id}>
+                  <a
+                    href={"#" + item.id}
+                    className={(pagina === item.id ? "activo" : "") + (item.urgente ? " nav-urgente" : "")}
+                    onClick={cerrar}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              )
+            )}
           </ul>
         </nav>
       </div>

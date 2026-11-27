@@ -17,7 +17,7 @@ export default function Autorizaciones() {
       <section className="autorizaciones-hero">
         <div className="contenedor">
           <span className="etiqueta">Online · sin turnos ni filas</span>
-          <h1>Autorizaciones</h1>
+          <h1>Gestiones Online</h1>
           <p>
             Pedí la autorización de tus prácticas, estudios y recetas desde la App OSMISS,
             cuando quieras y desde donde estés.

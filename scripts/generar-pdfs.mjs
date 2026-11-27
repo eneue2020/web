@@ -43,15 +43,15 @@ function documento(plan, desc) {
   @page { size: A4; margin: 18mm 16mm 20mm; }
   * { box-sizing: border-box; }
   body { font-family: "Segoe UI", Roboto, Arial, sans-serif; color: #1f2937; font-size: 10.5pt; line-height: 1.5; margin: 0; }
-  .portada { background: linear-gradient(130deg, #0b3d91, #1565c0 60%, #26a69a); color: #fff; padding: 22px 24px; border-radius: 10px; margin-bottom: 18px; }
+  .portada { background: linear-gradient(130deg, #1a53ae, #1565c0 60%, #26a69a); color: #fff; padding: 22px 24px; border-radius: 10px; margin-bottom: 18px; }
   .portada .marca { font-weight: 800; font-size: 14pt; letter-spacing: .5px; }
   .portada h1 { margin: 6px 0 2px; font-size: 22pt; }
   .portada p { margin: 0; opacity: .9; }
   .indice { border: 1px solid #e5e7eb; border-radius: 10px; padding: 12px 18px; margin-bottom: 18px; }
-  .indice h2 { font-size: 12pt; color: #0b3d91; margin: 0 0 6px; }
+  .indice h2 { font-size: 12pt; color: #1a53ae; margin: 0 0 6px; }
   .indice ol { columns: 2; margin: 0; padding-left: 0; list-style: none; font-size: 9.5pt; }
   .indice a { color: #1f2937; text-decoration: none; }
-  .capitulo h2 { color: #0b3d91; font-size: 13pt; border-bottom: 2px solid #26a69a; padding-bottom: 4px; margin: 20px 0 8px; break-after: avoid; }
+  .capitulo h2 { color: #1a53ae; font-size: 13pt; border-bottom: 2px solid #26a69a; padding-bottom: 4px; margin: 20px 0 8px; break-after: avoid; }
   h5 { font-size: 11pt; color: #1565c0; margin: 12px 0 4px; break-after: avoid; }
   h6 { font-size: 10.5pt; margin: 10px 0 4px; break-after: avoid; }
   p { margin: 0 0 8px; }

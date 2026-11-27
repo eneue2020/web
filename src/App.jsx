@@ -34,7 +34,7 @@ export default function App() {
 
   useEffect(() => {
     // Páginas que no están en el menú pero tienen título propio.
-    const otras = { afiliarme: "Quiero afiliarme", "trabaja-con-nosotros": "Trabajá con nosotros" };
+    const otras = { novedades: "Novedades", "trabaja-con-nosotros": "Trabajá con nosotros" };
     const titulo = DATA.menu.find((m) => m.id === pagina)?.label || otras[pagina];
     document.title = (titulo && pagina !== "home" ? titulo + " | " : "") + "OSMISS - Obra Social";
   }, [pagina]);
