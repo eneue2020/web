@@ -4,6 +4,7 @@ import { BENEFICIOS } from "../beneficios.js";
 import { Pagina, Titulo, NoEncontrado } from "../components/Layout.jsx";
 import CuadroBeneficios from "../components/CuadroBeneficios.jsx";
 import ModalDetalle from "../components/ModalDetalle.jsx";
+import CredencialDigital from "../components/CredencialDigital.jsx";
 import { GrillaPlanes } from "../components/Planes.jsx";
 import { CtaAfiliarme } from "../components/Bloques.jsx";
 
@@ -37,7 +38,7 @@ function PlanDetalle({ id }) {
         <a href="#planes" className="volver">← Todos los planes</a>
         <div className={"plan-ficha" + (plan.destacado ? " destacado" : "")}>
           <div className="plan-ficha-imagen" style={plan.imagen ? { backgroundImage: `url("${plan.imagen}")` } : null}>
-            {!plan.imagen && <span>{plan.nombre}</span>}
+            {!plan.imagen && <CredencialDigital plan={plan} />}
             {plan.destacado && <span className="cinta">★ PLAN SUPERADOR</span>}
           </div>
           <div className="plan-ficha-texto">
