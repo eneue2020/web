@@ -231,7 +231,7 @@ a { color: inherit; }
 }
 .plan .btn { text-align: center; }
 
-/* Plan destacado (OSMISS-500) */
+/* Plan destacado (OSMISS-300) */
 .plan.destacado {
   background: linear-gradient(160deg, var(--azul) 0%, var(--azul-medio) 60%, var(--verde) 130%);
   color: var(--blanco);

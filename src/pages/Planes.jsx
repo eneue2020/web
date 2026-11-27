@@ -29,7 +29,7 @@ function PlanDetalle({ id }) {
   const plan = DATA.planes.find((p) => p.id === id);
   if (!plan) return <NoEncontrado />;
   const cartillaUrl = DATA.config.cartillaUrl; // cartilla dentro de la app de afiliados
-  // "cuadroBeneficios" permite que un plan use el cuadro de otro (ej.: OSMISS-500 → OSMISS-200).
+  // "cuadroBeneficios" permite que un plan use el cuadro de otro (ej.: OSMISS-300 → OSMISS-200).
   const cuadro = BENEFICIOS[plan.cuadroBeneficios || plan.id];
   return (
     <section className="seccion">

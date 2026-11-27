@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-// Navegación por hash: #planes, #planes/osmiss-500, #novedades/<id>
+// Navegación por hash: #planes, #planes/osmiss-300, #novedades/<id>
 function leer() {
   const [pagina, detalle] = (window.location.hash.replace("#", "") || "home").split("/");
   return { pagina, detalle };

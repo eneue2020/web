@@ -23,7 +23,7 @@ OSMISS (sitio público)
 │   ├── OSMISS-100 ................................... /planes/osmiss-100
 │   ├── OSMISS-150 ................................... /planes/osmiss-150
 │   ├── OSMISS-200 ................................... /planes/osmiss-200
-│   └── OSMISS-500  ★ plan destacado ................. /planes/osmiss-500
+│   └── OSMISS-300  ★ plan destacado ................. /planes/osmiss-300
 │        (cada ficha: Beneficios · Ver Detalle Completo [modal + PDF] · Ver cartilla · Quiero afiliarme)
 │
 ├── Cartilla ......................................... /cartilla
@@ -120,7 +120,7 @@ flowchart TD
 Orden de bloques:
 1. **Carrusel principal** — 4 slides (2 de planes, 2 de noticias). Cada slide: tipo, título, bajada, CTA, destino, orden, activo, imagen desktop e imagen mobile. Avance automático cada 5 s, flechas y puntos, pausa al pasar el mouse.
 2. **Accesos rápidos** — Autorizaciones (App) · Cartilla · Credencial digital (App) · Urgencias 24 hs (llamada directa).
-3. **Nuestros planes** — 4 cards. **OSMISS-500 destacado** (cinta "★ PLAN SUPERADOR", color y tamaño mayor). Cada card: "Ver cobertura" (→ ficha) y "Ver cartilla" (→ App).
+3. **Nuestros planes** — 4 cards. **OSMISS-300 destacado** (cinta "★ PLAN SUPERADOR", color y tamaño mayor). Cada card: "Ver cobertura" (→ ficha) y "Ver cartilla" (→ App).
 4. **¿Por qué elegirnos?** — 4 motivos con ícono.
 5. **Nuestros prestadores** — carrusel horizontal continuo de logos + botón "Ver la cartilla completa".
 6. **Últimas novedades** — 3 notas + "Ver todas las novedades".
@@ -128,7 +128,7 @@ Orden de bloques:
 
 ### 3.2 Planes `/planes`
 - Grilla de las 4 cards (igual que en Home).
-- **Tabla comparativa** de planes (columna del OSMISS-500 resaltada).
+- **Tabla comparativa** de planes (columna del OSMISS-300 resaltada).
 - CTA "Quiero afiliarme".
 
 ### 3.3 Ficha de plan `/planes/{plan}`
@@ -335,12 +335,12 @@ y las descripciones completas en `src/descripciones.js`. Los PDF se generan con 
 ## 9. Pendientes y puntos a validar
 
 **Contenido de ejemplo a reemplazar**
-- Cards, características y tabla comparativa de planes (cobertura de ejemplo; en especial OSMISS-500).
+- Cards, características y tabla comparativa de planes (cobertura de ejemplo; en especial OSMISS-300).
 - Noticias, Prevención, Misión/Visión/Valores, "¿Por qué elegirnos?".
 - Fotos del carrusel (Unsplash, licencia libre): reemplazar por fotos propias o alojarlas en el sitio.
 
 **A definir / validar por OSMISS**
-- **OSMISS-500**: el sitio actual y la App solo mencionan los planes 100, 150 y 200. Hoy el 500 usa el cuadro de beneficios y la descripción completa del 200.
+- **OSMISS-300**: el sitio actual y la App solo mencionan los planes 100, 150 y 200. Hoy el 300 usa el cuadro de beneficios y la descripción completa del 200.
 - **Logos de prestadores** destacados (IMAC, Centro Médico Monserrat, Sanatorio del Oeste, San Camilo, Anchorena, Bazterrica, FLENI, Favaloro, Arauz, GEDYT, Sanatorio Modelo Caseros): OSMISS los gestiona con cada prestador.
 - **URLs de Fipem y Funsalud**.
 - **Empresas**: el formulario "Quiero asociar a mi empresa" se envía por ahora por email a **contrataciones@osmiss.org.ar** (el backend debe reenviarlo a esa casilla); definir cómo ingresa luego al CRM (no está en el alcance de Zoho de la propuesta). Validar también los beneficios y los rangos de cantidad de empleados (textos de ejemplo).
