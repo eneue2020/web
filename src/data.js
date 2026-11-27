@@ -260,14 +260,14 @@ export const DATA = {
   // Sin logo se muestra el nombre. Usar logos provistos o autorizados por cada prestador.
   logos: [
     { nombre: "IMAC", logo: "logos/prestadores/imac.png" },
-    { nombre: "Centro Médico Monserrat", logo: "" },
+    { nombre: "Centro Médico Monserrat", logo: "logos/prestadores/centro-medico-monserrat.png" },
     { nombre: "Sanatorio del Oeste", logo: "logos/prestadores/sanatorio-del-oeste.png" },
-    { nombre: "San Camilo", logo: "" },
-    { nombre: "Anchorena", logo: "" },
+    { nombre: "Clínica San Camilo", logo: "logos/prestadores/clinica-san-camilo.png" },
+    { nombre: "Sanatorio Anchorena", logo: "logos/prestadores/sanatorio-anchorena.svg" },
     { nombre: "Clínica Bazterrica", logo: "logos/prestadores/bazterrica.svg" },
     { nombre: "FLENI", logo: "logos/prestadores/fleni.png" },
     { nombre: "Fundación Favaloro", logo: "logos/prestadores/favaloro.jpg" },
-    { nombre: "Arauz", logo: "" },
+    { nombre: "Instituto Otorrinolaringológico Arauz", logo: "logos/prestadores/instituto-arauz.png" },
     { nombre: "GEDYT", logo: "logos/prestadores/gedyt.webp" },
     { nombre: "Sanatorio Modelo de Caseros", logo: "logos/prestadores/sanatorio-modelo-caseros.png" },
   ],
