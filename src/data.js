@@ -10,6 +10,7 @@ export const DATA = {
     // App de afiliados OSMISS en bymovi, donde está publicada la cartilla.
     appUrl: "https://osmiss-app.bymovi.com/",
     cartillaUrl: "https://osmiss-app.bymovi.com/cartilla",
+    telemedicinaUrl: "https://idoc.vittal.com.ar/", // app de telemedicina (iDoc de VITTAL), incluida en todos los planes
     // Cartilla embebida en la sección Cartilla. Medidas de la app de bymovi (Ionic split-pane):
     // el menú lateral mide 25% del ancho (entre 270 y 380 px) y aparece desde 992 px.
     // Si bymovi cambia su diseño, ajustar acá esos valores y el alto de la barra superior.
@@ -201,7 +202,7 @@ export const DATA = {
       bajada: "Cobertura esencial",
       imagen: "",
       descripcion: "La cobertura básica para cuidar tu salud día a día, con acceso a médicos de cartilla y guardia las 24 horas.",
-      caracteristicas: ["Consultas médicas PMO", "Guardia 24 hs", "Medicamentos al 40%", "Análisis clínicos básicos"],
+      caracteristicas: ["Consultas médicas PMO", "Guardia 24 hs", "Telemedicina", "Medicamentos al 40%", "Análisis clínicos básicos"],
       beneficios: ["Credencial digital", "Atención telefónica"],
       infoAdicional: "Ideal para personas jóvenes que buscan una cobertura simple y accesible.",
     },
@@ -211,7 +212,7 @@ export const DATA = {
       bajada: "Cobertura ampliada",
       imagen: "",
       descripcion: "Sumá especialistas sin derivación y odontología general a tu cobertura esencial.",
-      caracteristicas: ["Todo lo del OSMISS-100", "Especialistas sin derivación", "Odontología general", "Medicamentos al 50%"],
+      caracteristicas: ["Todo lo del OSMISS-100", "Especialistas sin derivación", "Telemedicina", "Odontología general", "Medicamentos al 50%"],
       beneficios: ["Credencial digital", "Descuentos en farmacias adheridas"],
       infoAdicional: "Pensado para quienes necesitan consultar especialistas con frecuencia.",
     },
@@ -221,7 +222,7 @@ export const DATA = {
       bajada: "Cobertura integral",
       imagen: "",
       descripcion: "Cobertura integral con internación, óptica y kinesiología para vos y tu grupo familiar.",
-      caracteristicas: ["Todo lo del OSMISS-150", "Internación en habitación compartida", "Óptica y kinesiología", "Medicamentos al 60%"],
+      caracteristicas: ["Todo lo del OSMISS-150", "Internación en habitación compartida", "Telemedicina", "Óptica y kinesiología", "Medicamentos al 60%"],
       beneficios: ["Credencial digital", "Descuentos en farmacias", "Plan materno infantil"],
       infoAdicional: "Recomendado para familias.",
     },
@@ -240,6 +241,7 @@ export const DATA = {
         "Todo lo del OSMISS-200",
         "Internación en habitación individual",
         "Cobertura en todo el país",
+        "Telemedicina",
         "Ortodoncia (hasta 15 años) y Endodoncia",
         "Medicamentos al 80%",
       ],
