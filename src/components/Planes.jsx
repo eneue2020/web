@@ -14,6 +14,7 @@ export function PlanCard({ plan }) {
       </a>
       <a href={DATA.config.cartillaUrl} target="_blank" rel="noopener" className="link-cartilla">Ver cartilla →</a>
       <a href={DATA.config.telemedicinaUrl} target="_blank" rel="noopener" className="link-cartilla">Telemedicina →</a>
+      <a href={DATA.config.telemedicinaInstructivoUrl} target="_blank" rel="noopener" className="link-cartilla">Cómo usar iDoc →</a>
     </article>
   );
 }
