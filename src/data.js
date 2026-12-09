@@ -11,6 +11,7 @@ export const DATA = {
     appUrl: "https://osmiss-app.bymovi.com/",
     cartillaUrl: "https://osmiss-app.bymovi.com/cartilla",
     telemedicinaUrl: "https://idoc.vittal.com.ar/", // app de telemedicina (iDoc de VITTAL), incluida en todos los planes
+    telemedicinaInstructivoUrl: "instructivo-idoc.html", // instructivo paso a paso de iDoc (public/instructivo-idoc.html)
     // Cartilla embebida en la sección Cartilla. Medidas de la app de bymovi (Ionic split-pane):
     // el menú lateral mide 25% del ancho (entre 270 y 380 px) y aparece desde 992 px.
     // Si bymovi cambia su diseño, ajustar acá esos valores y el alto de la barra superior.
