@@ -11,7 +11,7 @@ import { CtaAfiliarme } from "../components/Bloques.jsx";
 const COMPARATIVA = [
   ["Consultas médicas", "✔", "✔", "✔", "✔"],
   ["Especialistas sin derivación", "—", "✔", "✔", "✔"],
-  ["Telemedicina", "✔", "✔", "✔", "✔"],
+  ["Video Consulta", "✔", "✔", "✔", "✔"],
   ["Odontología", "—", "General", "General", "Completa + ortodoncia"],
   ["Internación", "—", "—", "Compartida", "Individual"],
   ["Medicamentos", "40%", "50%", "60%", "80%"],
@@ -58,7 +58,7 @@ function PlanDetalle({ id }) {
                 </button>
               )}
               <a href={cartillaUrl} target="_blank" rel="noopener" className="btn btn-secundario">Ver cartilla</a>
-              <a href={DATA.config.telemedicinaUrl} target="_blank" rel="noopener" className="btn btn-secundario">Telemedicina</a>
+              <a href={DATA.config.telemedicinaUrl} target="_blank" rel="noopener" className="btn btn-secundario">Video Consulta</a>
               <a href={DATA.config.telemedicinaInstructivoUrl} target="_blank" rel="noopener" className="btn btn-secundario">Cómo usar iDoc</a>
               <button className="btn btn-secundario" onClick={() => setVerDetalle(true)} aria-haspopup="dialog">
                 Ver Detalle Completo
