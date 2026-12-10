@@ -43,11 +43,14 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .need li{padding:8px 0 8px 30px;position:relative;border-top:1px solid rgba(255,255,255,.15)}
 .need li:first-child{border-top:0}
 .need li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--orange)}
+.volver{display:inline-block;margin-bottom:14px;color:#fff;font-weight:700;text-decoration:none;opacity:.9}
+.volver:hover,.volver:focus-visible{opacity:1;text-decoration:underline}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
 </style>
 <header class="band hero">
   <div class="wrap">
     <div>
+      <a class="volver" href="./" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}">← Volver a OSMISS</a>
       <h1>Cómo hacer tu video consulta médica online con vittal iDoc</h1>
       <p class="lead">Con iDoc hablás por videollamada con un médico desde tu computadora o tu celular, estés donde estés. Te contamos cómo registrarte y cómo iniciar tu primera videoconsulta.</p>
       <a class="btn" href="https://idoc.vittal.com.ar/">Ir a idoc.vittal.com.ar →</a>

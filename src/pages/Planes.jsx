@@ -59,7 +59,7 @@ function PlanDetalle({ id }) {
               )}
               <a href={cartillaUrl} target="_blank" rel="noopener" className="btn btn-secundario">Ver cartilla</a>
               <a href={DATA.config.telemedicinaUrl} target="_blank" rel="noopener" className="btn btn-secundario">Video Consulta</a>
-              <a href={DATA.config.telemedicinaInstructivoUrl} target="_blank" rel="noopener" className="btn btn-secundario">Cómo usar iDoc</a>
+              <a href={DATA.config.telemedicinaInstructivoUrl} className="btn btn-secundario">Cómo usar iDoc</a>
               <button className="btn btn-secundario" onClick={() => setVerDetalle(true)} aria-haspopup="dialog">
                 Ver Detalle Completo
               </button>
