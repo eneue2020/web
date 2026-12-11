@@ -27,6 +27,7 @@ OSMISS (sitio público)
 │        (cada ficha: Beneficios · Ver Detalle Completo [modal + PDF] · Ver cartilla · Quiero afiliarme)
 │
 ├── Cartilla ......................................... /cartilla
+├── Telemedicina (videoconsulta con iDoc) ............ /telemedicina
 ├── Novedades ........................................ /novedades
 │   └── Nota ......................................... /novedades/{id-de-la-nota}
 ├── Prevención ....................................... /prevencion
@@ -66,6 +67,8 @@ flowchart TD
     P1 --> A[Formulario Quiero afiliarme]
     P1 --> C[(Cartilla en App bymovi)]
     H --> CA[Cartilla embebida]
+    H -->|Menú| TM[Telemedicina] --> IDOC[(iDoc de VITTAL)]
+    TM --> INS[Instructivo iDoc]
     H --> N[Novedades] --> N1[Nota]
     H --> T[Trámites] -->|Hacer la consulta: área preseleccionada| CO
     H --> AU[Autorizaciones] --> APP[(App: Pedidos de autorización)]
@@ -108,7 +111,7 @@ flowchart TD
 | Elemento | Escritorio / tablet | Celular |
 |---|---|---|
 | **Barra de urgencias** (roja, fija arriba) | "Urgencias y emergencias 24 hs" + 0810-333-8888 y (011) 4000-8888 clickeables + "Más información" → /urgencias | Se oculta (la reemplaza el botón flotante) |
-| **Menú principal** (fijo) | Home · Planes · Cartilla · Novedades · Prevención · Institucional · FAQ · Trámites · Autorizaciones · **Empresas** · Contactos · **Urgencias** (en rojo) + botón **Quiero afiliarme** | Menú hamburguesa (☰) por debajo de 1340 px |
+| **Menú principal** (fijo) | Home · Planes · Cartilla · **Telemedicina** · Novedades · Prevención · Institucional · FAQ · Trámites · Autorizaciones · **Empresas** · Contactos · **Urgencias** (en rojo) + botón **Quiero afiliarme** | Menú hamburguesa (☰) hasta 1600 px de ancho |
 | **Botón flotante Urgencias** | — | Botón rojo fijo abajo a la derecha; despliega panel con 2 botones "Llamar al…" (no aparece dentro de /urgencias) |
 | **Footer** | Logo · Navegación · Planes · Contacto (urgencias 24 hs, teléfonos, email, dirección, horario) · Quiero afiliarme · Instituciones vinculadas · RNOS, CUIT y SSSalud | Igual, en una columna |
 
@@ -143,6 +146,12 @@ Orden de bloques:
 ### 3.4 Cartilla `/cartilla`
 - Cartilla de bymovi **embebida** (iframe), recortando su menú lateral y su barra superior para que se vea integrada al sitio.
 - Link "Abrir la cartilla en la App OSMISS" (pantalla completa).
+
+### 3.4 bis Telemedicina `/telemedicina`
+- Videoconsulta con **iDoc** (plataforma de telemedicina de VITTAL), incluida en todos los planes. Se accede desde el **menú principal**; ya no aparece en las cards, fichas ni comparativa de planes.
+- Tres pasos (qué es, registrarse una sola vez, iniciar la consulta) y botones **Ir a Video Consulta** (iDoc, pestaña nueva) y **Cómo usar iDoc (paso a paso)** (`/instructivo-idoc.html`).
+- "Antes de empezar": qué tener a mano (DNI, número de afiliado, email y celular) y aviso de que no es para emergencias (→ Urgencias).
+- El instructivo `public/instructivo-idoc.html` vuelve a esta sección con "← Volver a OSMISS".
 
 ### 3.5 Novedades `/novedades` y `/novedades/{id-de-la-nota}`
 - Listado de notas (fecha, título, resumen, "Leer más").
@@ -198,7 +207,7 @@ Orden de bloques:
 
 ### 3.12 Urgencias `/urgencias`
 - Números del **Centro Coordinador de Urgencias (VITTAL)** en grande, "Tocá para llamar": **0810-333-8888** y **(011) 4000-8888** — 24 hs, 365 días.
-- Servicios: emergencias, urgencias y médico a domicilio. (No incluir telemedicina: OSMISS no ofrece este servicio por ahora.)
+- Servicios: emergencias, urgencias y médico a domicilio. (La telemedicina tiene su propia sección: [Telemedicina](#34-bis-telemedicina-telemedicina).)
 - Qué tener a mano · Emergencias sin cargo (código rojo) · Números públicos 107 (SAME) y 911.
 
 ### 3.13 Quiero afiliarme `/afiliarme` y `/afiliarme/{plan}`
@@ -227,6 +236,7 @@ Orden de bloques:
 | SSSalud | https://www.argentina.gob.ar/sssalud | Institucional, footer |
 | Círculo de Ministros | http://circulodeministros.com.ar/ | Institucional, footer |
 | Mutualidad del Círculo | https://www.mutualdelcirculodeministros.org.ar/ | Institucional, footer |
+| Telemedicina iDoc (VITTAL) | https://idoc.vittal.com.ar/ | Telemedicina ("Ir a Video Consulta") |
 | Mapa Casa Central | https://maps.app.goo.gl/6KXKt7Ua6w6kS43D9 | Contactos |
 
 > Las pantallas de la App (salvo cartilla) requieren inicio de sesión del afiliado.
