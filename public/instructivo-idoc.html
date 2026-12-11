@@ -13,7 +13,7 @@
    PICTURE: las capturas reales de iDoc, dentro de un marco de pantalla.
    COLOUR and TYPE: azul vittal dominante, celeste de apoyo, naranja de los indicadores de paso; Nunito Sans.
    LAYOUT: portada azul con los requisitos, índice de pasos, pasos en columna con captura al costado, FAQ y contacto. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1a2e);--soft:light-dark(#eaf4fc,#132743);--ink:light-dark(#14233a,#e8f0fa);--mute:light-dark(#4b5c74,#a9bbd3);--blue:light-dark(#0057b8,#5aa6ff);--deep:#0057b8;--orange:#f5a623;--line:light-dark(#d5e3f2,#24416a)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1a2e);--soft:light-dark(#eaf4fc,#132743);--ink:light-dark(#14233a,#e8f0fa);--mute:light-dark(#4b5c74,#a9bbd3);--blue:light-dark(#1a53ae,#5aa6ff);--deep:#1a53ae;--orange:#ffc53d;--line:light-dark(#d5e3f2,#24416a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -72,7 +72,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .toc .scroll{display:flex;flex-wrap:wrap;gap:6px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
 .toc a{flex:none;text-decoration:none;font-weight:700;font-size:15px;color:var(--ink);padding:8px 12px;border-radius:999px;min-height:40px;display:flex;align-items:center;gap:6px}
 .toc a:hover,.toc a:focus-visible{background:var(--soft);outline:none}
-.toc b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--orange);color:#fff;font-size:12px}
+.toc b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--orange);color:var(--deep);font-size:12px}
 @media(max-width:900px){.toc{position:static}}
 </style>
 <nav class="toc" aria-label="Pasos">
@@ -92,7 +92,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .steps{position:relative}
 .step{display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,1.15fr);gap:clamp(16px,3vw,40px);padding:clamp(28px,4vw,48px) 0;border-top:1px solid var(--line)}
 .step:first-child{border-top:0}
-.num{width:48px;height:48px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;font-size:22px;display:grid;place-items:center}
+.num{width:48px;height:48px;border-radius:50%;background:var(--orange);color:var(--deep);font-weight:800;font-size:22px;display:grid;place-items:center}
 .step h2{margin:6px 0 12px}
 .step p{margin:0 0 12px;max-width:62ch}
 .step ol,.step ul{margin:0 0 12px;padding-left:1.25em}
