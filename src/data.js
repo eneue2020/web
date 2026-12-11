@@ -155,7 +155,7 @@ export const DATA = {
       destino: "planes/osmiss-300",
       imagen: "https://images.unsplash.com/photo-1758691462126-2ee47c8bf9e7?auto=format&fit=crop&w=1920&h=800&q=75",
       imagenMobile: "https://images.unsplash.com/photo-1758691462126-2ee47c8bf9e7?auto=format&fit=crop&crop=faces&w=800&h=1000&q=70",
-      fondo: "linear-gradient(120deg, #1a53ae 0%, #1565c0 55%, #26a69a 100%)",
+      fondo: "linear-gradient(120deg, #1a53ae 0%, #1a53ae 55%, #26a69a 100%)",
     },
     {
       orden: 2,
@@ -179,7 +179,7 @@ export const DATA = {
       destino: "novedades/vacunacion-antigripal-2026",
       imagen: "https://images.unsplash.com/photo-1576765974102-b756026ecee3?auto=format&fit=crop&w=1920&h=800&q=75",
       imagenMobile: "https://images.unsplash.com/photo-1576765974102-b756026ecee3?auto=format&fit=crop&crop=faces&w=800&h=1000&q=70",
-      fondo: "linear-gradient(120deg, #4527a0 0%, #5e35b1 55%, #1e88e5 100%)",
+      fondo: "linear-gradient(120deg, #4527a0 0%, #5e35b1 55%, #1a53ae 100%)",
     },
     {
       orden: 4,
@@ -191,7 +191,7 @@ export const DATA = {
       destino: "novedades/credencial-digital",
       imagen: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=1920&h=800&q=75",
       imagenMobile: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&crop=faces&w=800&h=1000&q=70",
-      fondo: "linear-gradient(120deg, #bf360c 0%, #f4511e 55%, #ffb300 100%)",
+      fondo: "linear-gradient(120deg, #1a53ae 0%, #1a53ae 55%, #ffc53d 100%)",
     },
   ],
 
