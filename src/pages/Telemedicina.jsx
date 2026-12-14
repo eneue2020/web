@@ -6,55 +6,58 @@ export default function Telemedicina() {
   const { telemedicinaUrl, telemedicinaInstructivoUrl } = DATA.config;
   return (
     <>
-      <Pagina titulo="Telemedicina" bajada="Consultá con un médico por videollamada, desde tu casa o donde estés">
+      <Pagina titulo="Telemedicina" bajada="Consultas médicas por videollamada, desde el hogar o desde cualquier lugar">
         <div className="grilla">
           <div className="tarjeta motivo">
             <div className="icono">💻</div>
             <h3>Videoconsulta con iDoc</h3>
             <p>
-              Con iDoc, la plataforma de telemedicina de VITTAL, hablás con un médico por videollamada desde tu
-              computadora o tu celular. Está incluida en todos los planes de OSMISS.
+              iDoc es la plataforma de telemedicina de VITTAL. Permite realizar consultas médicas por
+              videollamada desde una computadora o un teléfono celular. El servicio está incluido en todos
+              los planes de OSMISS.
             </p>
           </div>
           <div className="tarjeta motivo">
             <div className="icono">📝</div>
-            <h3>Registrate una sola vez</h3>
+            <h3>Registro único</h3>
             <p>
-              La primera vez creá tu cuenta en iDoc con tu DNI, tu número de afiliado, un email y tu celular.
-              Después solo iniciás sesión.
+              Para el primer ingreso es necesario crear una cuenta en iDoc con el DNI, el número de afiliado,
+              un correo electrónico y un número de teléfono celular. En los ingresos siguientes solo se debe
+              iniciar sesión.
             </p>
           </div>
           <div className="tarjeta motivo">
             <div className="icono">🩺</div>
-            <h3>Iniciá tu consulta</h3>
+            <h3>Inicio de la consulta</h3>
             <p>
-              Entrá a iDoc, elegí la videoconsulta y esperá a que te atienda el médico. Necesitás conexión a
-              internet, cámara y micrófono.
+              Una vez dentro de iDoc, seleccione la opción de videoconsulta y aguarde la atención del médico.
+              Se requiere conexión a internet, cámara y micrófono.
             </p>
           </div>
         </div>
         <div className="acciones" style={{ justifyContent: "center", marginTop: 28 }}>
           <a href={telemedicinaUrl} target="_blank" rel="noopener" className="btn btn-destacado">Ir a Video Consulta</a>
-          <a href={telemedicinaInstructivoUrl} className="btn btn-primario">Cómo usar iDoc (paso a paso)</a>
+          <a href={telemedicinaInstructivoUrl} className="btn btn-primario">Instructivo de uso de iDoc</a>
         </div>
       </Pagina>
 
       <section className="seccion seccion-alterna">
         <div className="contenedor">
-          <Titulo titulo="Antes de empezar" />
+          <Titulo titulo="Antes de comenzar" />
           <div className="grilla">
             <div className="tarjeta">
-              <h3>Tené a mano</h3>
+              <h3>Datos necesarios</h3>
               <ul className="lista-check">
-                <li>Tu DNI y tu número de afiliado</li>
-                <li>Un email al que tengas acceso</li>
-                <li>Tu número de celular</li>
+                <li>DNI y número de afiliado</li>
+                <li>Un correo electrónico de uso habitual</li>
+                <li>Número de teléfono celular</li>
               </ul>
             </div>
             <div className="tarjeta">
-              <h3>No es para emergencias</h3>
+              <h3>No es un servicio de emergencias</h3>
               <p style={{ marginBottom: 14 }}>
-                Ante una urgencia o una emergencia, no uses la videoconsulta: llamá al Centro Coordinador de Urgencias.
+                Ante una urgencia o una emergencia, no utilice la videoconsulta: comuníquese con el Centro
+                Coordinador de Urgencias.
               </p>
               <a href="#urgencias" className="btn btn-primario">Ver urgencias y emergencias</a>
             </div>
